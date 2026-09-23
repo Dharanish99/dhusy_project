@@ -1,0 +1,15 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local Django data and generated static output
+db.sqlite3
+staticfiles/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
